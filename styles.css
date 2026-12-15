@@ -795,3 +795,73 @@ html:not(.js) .boot { display: none; }
   }
   .projects-layout > .project-secondary .project-cover { min-height: 190px; }
 }
+
+
+/* ---------- Carta de Honra ao Mérito SENAI ---------- */
+.certificate-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+.certificate-featured > h2 {
+  margin: 0;
+  color: var(--green-l);
+  font-family: var(--f-title);
+  font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+.cert-featured {
+  display: grid;
+  grid-template-columns: minmax(150px, .7fr) minmax(0, 1.3fr);
+  min-height: 190px;
+  border-color: var(--green);
+  background: linear-gradient(120deg, rgba(11, 61, 46, .28), rgba(10, 14, 20, .92) 62%);
+}
+.cert-featured-mark {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  min-height: 190px;
+  padding: 24px;
+  color: var(--green-l);
+  background: radial-gradient(circle, rgba(34, 197, 94, .17), transparent 68%), var(--blue-d);
+  border-right: 2px solid var(--line);
+  text-align: center;
+}
+.cert-featured-mark .pxi {
+  width: 54px;
+  height: 54px;
+  filter: drop-shadow(4px 4px 0 rgba(0,0,0,.45));
+}
+.cert-featured-label {
+  font-family: var(--f-pixel);
+  font-size: .55rem;
+  line-height: 1.7;
+  letter-spacing: 1px;
+}
+.cert-featured .cert-info {
+  padding: clamp(18px, 3vw, 30px);
+  gap: 9px;
+}
+.cert-featured .cert-info h3 {
+  color: var(--green-l);
+  font-size: clamp(1.3rem, 2.8vw, 1.8rem);
+}
+.cert-featured-description {
+  max-width: 60ch;
+  color: var(--muted);
+  font-family: var(--f-mono);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+@media (max-width: 640px) {
+  .cert-featured { grid-template-columns: 1fr; }
+  .cert-featured-mark {
+    min-height: 125px;
+    border-right: 0;
+    border-bottom: 2px solid var(--line);
+  }
+}
