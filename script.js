@@ -346,7 +346,174 @@
   const certDetail = $('#certificateDetail');
   const certContent = $('#certificateDetailContent');
   const certBack = $('#certificateBack');
-  const certPages = {"senai":"<main id=\"main\">\n      <section class=\"page-header\">\n        <div class=\"container\">\n          <p class=\"crumbs\" data-reveal><a href=\"./index.html\">home</a> / <a href=\"./index.html#certificados\">certificados</a> / <span>senai</span></p>\n          <img class=\"inst-logo\" src=\"./images/cursos/senai.jpg\" alt=\"Logo SENAI\" />\n          <h1 data-reveal style=\"--d: 1\">Certificados <span>SENAI</span></h1>\n          <p data-reveal style=\"--d: 2\">Estudante de Desenvolvimento de Sistemas. Histórico de competências transversais e qualificações técnicas adquiridas no SENAI.</p>\n        </div>\n      </section>\n\n      <section class=\"page-section\">\n        <div class=\"container\">\n          <div class=\"certificate-grid\">\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"code\"></span>\n            <div>\n              <h3>Tecnologia da Informação e Comunicação</h3>\n              <p>Competência Transversal</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"chip\"></span>\n            <div>\n              <h3>Lógica de Programação</h3>\n              <p>Competência Transversal</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"chart\"></span>\n            <div>\n              <h3>Excel Básico</h3>\n              <p>Ferramentas Office</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"lock\"></span>\n            <div>\n              <h3>Por dentro da Segurança Cibernética</h3>\n              <p>Segurança da Informação</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"robot\"></span>\n            <div>\n              <h3>Ética na Inteligência Artificial</h3>\n              <p>Tecnologias Emergentes</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"gear\"></span>\n            <div>\n              <h3>Fundamentos da Inteligência Artificial</h3>\n              <p>Fluência Digital</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"factory\"></span>\n            <div>\n              <h3>Desenvolvimento a Indústria 4.0</h3>\n              <p>Inovação Industrial</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"globe\"></span>\n            <div>\n              <h3>Cidadania Digital e Uso Consciente da Internet</h3>\n              <p>Ética Digital</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"leaf\"></span>\n            <div>\n              <h3>Desvendando ESG</h3>\n              <p>Sustentabilidade e Governança</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"leaf\"></span>\n            <div>\n              <h3>Desvendando a Descarbonização</h3>\n              <p>Meio Ambiente</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"cycle\"></span>\n            <div>\n              <h3>Geração de Valor Circular e Modelos de Negócios</h3>\n              <p>Negócios</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"scroll\"></span>\n            <div>\n              <h3>Fundamentos da Gestão de Projetos Aplicados</h3>\n              <p>Gestão e Indústria</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"palette\"></span>\n            <div>\n              <h3>Design Thinking</h3>\n              <p>Metodologias Ágeis</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"bulb\"></span>\n            <div>\n              <h3>Empreender SENAI</h3>\n              <p>Empreendedorismo</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"hourglass\"></span>\n            <div>\n              <h3>Gestão do Tempo</h3>\n              <p>Soft Skills</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"helmet\"></span>\n            <div>\n              <h3>Segurança no Trabalho</h3>\n              <p>Competência Transversal</p>\n              \n            </div>\n          </article>\n          <article class=\"mini-card px\" data-reveal>\n            <span class=\"pxi\" data-px=\"check\"></span>\n            <div>\n              <h3>Compliance: Prevenir, Identificar e Corrigir</h3>\n              <p>Modo de Agir</p>\n              \n            </div>\n          </article>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"container page-nav\">\n        <a href=\"./index.html\" class=\"btn\"><span class=\"pxi\" data-px=\"arrowup\" style=\"transform:rotate(-90deg)\"></span>Página inicial</a>\n        <a href=\"./index.html#certificados\" class=\"btn btn-ghost\"><span class=\"pxi\" data-px=\"scroll\"></span>Todos os certificados</a>\n      </div>\n    </main>","sebrae":"<main id=\"main\">\n      <section class=\"page-header\">\n        <div class=\"container\">\n          <p class=\"crumbs\" data-reveal><a href=\"./index.html\">home</a> / <a href=\"./index.html#certificados\">certificados</a> / <span>sebrae</span></p>\n          <img class=\"inst-logo\" src=\"./images/cursos/sebrae.jpg\" alt=\"Logo SEBRAE\" />\n          <h1 data-reveal style=\"--d: 1\">Cursos <span>SEBRAE</span></h1>\n          <p data-reveal style=\"--d: 2\">Trilha Vitrine Sebrae — desenvolvimento pessoal, atitude empreendedora e criatividade.</p>\n        </div>\n      </section>\n\n      <section class=\"page-section\">\n        <div class=\"container\">\n          <div class=\"certificate-grid\">\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-vai-la-e-faz.jpg\" alt=\"Miniatura do certificado Vai Lá e Faz\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Vai Lá e Faz</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Vai%20L%C3%A1%20e%20Faz.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Vai%20L%C3%A1%20e%20Faz.pdf\" class=\"link-px\" download=\"Vai Lá e Faz.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-cheio-de-atitude.jpg\" alt=\"Miniatura do certificado Cheio de Atitude\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Cheio de Atitude</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Cheio%20de%20Atitude.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Cheio%20de%20Atitude.pdf\" class=\"link-px\" download=\"Cheio de Atitude.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-fala-ai.jpg\" alt=\"Miniatura do certificado Fala aí\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Fala aí</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Fala%20a%C3%AD.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Fala%20a%C3%AD.pdf\" class=\"link-px\" download=\"Fala aí.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-meu-sucesso.jpg\" alt=\"Miniatura do certificado Meu Sucesso\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Meu Sucesso</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Meu%20Sucesso.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Meu%20Sucesso.pdf\" class=\"link-px\" download=\"Meu Sucesso.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-criativos.jpg\" alt=\"Miniatura do certificado Criativos: O que são? Onde vivem? Do que se alimentam?\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Criativos: O que são? Onde vivem? Do que se alimentam?</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Criativos%20O%20que%20s%C3%A3o%20Onde%20vivem%20Do%20que%20se%20alimentam.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Criativos%20O%20que%20s%C3%A3o%20Onde%20vivem%20Do%20que%20se%20alimentam.pdf\" class=\"link-px\" download=\"Criativos O que são Onde vivem Do que se alimentam.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-fui-la-e-fiz.jpg\" alt=\"Miniatura do certificado Fui lá e fiz\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Fui lá e fiz</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Fui%20l%C3%A1%20e%20fiz.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Fui%20l%C3%A1%20e%20fiz.pdf\" class=\"link-px\" download=\"Fui lá e fiz.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sebrae-metamorfose.jpg\" alt=\"Miniatura do certificado Essa Metamorfose Ambulante\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Essa Metamorfose Ambulante</h3>\n                <p>Vitrine Sebrae</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Vitrine%20Sebrae/Essa%20Metamorfose%20Ambulante.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Vitrine%20Sebrae/Essa%20Metamorfose%20Ambulante.pdf\" class=\"link-px\" download=\"Essa Metamorfose Ambulante.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"container page-nav\">\n        <a href=\"./index.html\" class=\"btn\"><span class=\"pxi\" data-px=\"arrowup\" style=\"transform:rotate(-90deg)\"></span>Página inicial</a>\n        <a href=\"./index.html#certificados\" class=\"btn btn-ghost\"><span class=\"pxi\" data-px=\"scroll\"></span>Todos os certificados</a>\n      </div>\n    </main>","sesi":"<main id=\"main\">\n      <section class=\"page-header\">\n        <div class=\"container\">\n          <p class=\"crumbs\" data-reveal><a href=\"./index.html\">home</a> / <a href=\"./index.html#certificados\">certificados</a> / <span>sesi</span></p>\n          <img class=\"inst-logo\" src=\"./images/cursos/sesi.jpg\" alt=\"Logo SESI\" />\n          <h1 data-reveal style=\"--d: 1\">Certificados <span>SESI</span></h1>\n          <p data-reveal style=\"--d: 2\">Participações e conquistas alcançadas na instituição SESI.</p>\n        </div>\n      </section>\n\n      <section class=\"page-section\">\n        <div class=\"container\">\n          <div class=\"certificate-grid\">\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sesi-selibi-2025.jpg\" alt=\"Miniatura do certificado Participação Selibi 2025\" width=\"560\" height=\"401\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Participação Selibi 2025</h3>\n                <p>Evento / Competição</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Sesi/Selibi2025.jpg\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Sesi/Selibi2025.jpg\" class=\"link-px\" download=\"Selibi2025.jpg\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/sesi-canguru-2025.jpg\" alt=\"Miniatura do certificado Canguru de Matemática 2025\" width=\"560\" height=\"301\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Canguru de Matemática 2025</h3>\n                <p>Olimpíada / Participação</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Sesi/Canguru%202025.png\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Sesi/Canguru%202025.png\" class=\"link-px\" download=\"Canguru 2025.png\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"container page-nav\">\n        <a href=\"./index.html\" class=\"btn\"><span class=\"pxi\" data-px=\"arrowup\" style=\"transform:rotate(-90deg)\"></span>Página inicial</a>\n        <a href=\"./index.html#certificados\" class=\"btn btn-ghost\"><span class=\"pxi\" data-px=\"scroll\"></span>Todos os certificados</a>\n      </div>\n    </main>","fundacaoBradesco":"<main id=\"main\">\n      <section class=\"page-header\">\n        <div class=\"container\">\n          <p class=\"crumbs\" data-reveal><a href=\"./index.html\">home</a> / <a href=\"./index.html#certificados\">certificados</a> / <span>fundação bradesco</span></p>\n          <img class=\"inst-logo\" src=\"./images/cursos/fundacaoBradesco.jpg\" alt=\"Logo Fundação Bradesco\" />\n          <h1 data-reveal style=\"--d: 1\">Fundação <span>Bradesco</span></h1>\n          <p data-reveal style=\"--d: 2\">Cursos de qualificação e aperfeiçoamento profissional.</p>\n        </div>\n      </section>\n\n      <section class=\"page-section\">\n        <div class=\"container\">\n          <div class=\"certificate-grid\">\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/bradesco-educacao-financeira.jpg\" alt=\"Miniatura do certificado Educação Financeira\" width=\"560\" height=\"433\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Educação Financeira</h3>\n                <p>Fundação Bradesco</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Funda%C3%A7%C3%A3o%20Bradesco/Certificado_Educa%C3%A7%C3%A3o_Financeira.pdf\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Funda%C3%A7%C3%A3o%20Bradesco/Certificado_Educa%C3%A7%C3%A3o_Financeira.pdf\" class=\"link-px\" download=\"Certificado_Educação_Financeira.pdf\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"container page-nav\">\n        <a href=\"./index.html\" class=\"btn\"><span class=\"pxi\" data-px=\"arrowup\" style=\"transform:rotate(-90deg)\"></span>Página inicial</a>\n        <a href=\"./index.html#certificados\" class=\"btn btn-ghost\"><span class=\"pxi\" data-px=\"scroll\"></span>Todos os certificados</a>\n      </div>\n    </main>","outrosCursos":"<main id=\"main\">\n      <section class=\"page-header\">\n        <div class=\"container\">\n          <p class=\"crumbs\" data-reveal><a href=\"./index.html\">home</a> / <a href=\"./index.html#certificados\">certificados</a> / <span>extras</span></p>\n          \n          <h1 data-reveal style=\"--d: 1\">Certificados <span>Extras</span></h1>\n          <p data-reveal style=\"--d: 2\">Confira meus cursos complementares e certificados, que ampliam meus conhecimentos e habilidades em tecnologia.</p>\n        </div>\n      </section>\n\n      <section class=\"page-section\">\n        <div class=\"container\">\n          <div class=\"certificate-grid\">\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/extras-conecta.jpg\" alt=\"Miniatura do certificado Conecta — Comunicação &amp; Multimídia\" width=\"560\" height=\"394\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Conecta — Comunicação &amp; Multimídia</h3>\n                <p>Curso realizado na Igreja</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Extras/ConectaMidia.jpg\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Extras/ConectaMidia.jpg\" class=\"link-px\" download=\"Conecta-Comunicação&amp;Multimídia.jpg\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n            <article class=\"cert px\" data-reveal data-tilt>\n              <div class=\"cert-thumb\"><img src=\"./images/thumbs/extras-gemini.jpg\" alt=\"Miniatura do certificado Gemini Academy para Universitários 2026\" width=\"560\" height=\"396\" loading=\"lazy\" decoding=\"async\" /></div>\n              <div class=\"cert-info\">\n                <h3>Gemini Academy para Universitários 2026</h3>\n                <p>Funcionalidades do Google Gemini</p>\n                <div class=\"cert-actions\"><a href=\"./certificados/Extras/GeminiAcademy.jpg\" class=\"link-px\" target=\"_blank\" rel=\"noopener noreferrer\">Ver original ↗</a><a href=\"./certificados/Extras/GeminiAcademy.jpg\" class=\"link-px\" download=\"Gemini Academy para Universitários 2026.jpg\">Baixar ↓</a></div>\n              </div>\n              <span class=\"glare\" aria-hidden=\"true\"></span>\n            </article>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"container page-nav\">\n        <a href=\"./index.html\" class=\"btn\"><span class=\"pxi\" data-px=\"arrowup\" style=\"transform:rotate(-90deg)\"></span>Página inicial</a>\n        <a href=\"./index.html#certificados\" class=\"btn btn-ghost\"><span class=\"pxi\" data-px=\"scroll\"></span>Todos os certificados</a>\n      </div>\n    </main>"};
+  // Dados organizados por instituição. Para adicionar um certificado,
+  // basta incluir um objeto na lista "certificates" correspondente.
+  const certificateData = {
+    senai: {
+      institution: 'SENAI',
+      logo: './images/cursos/senai.jpg',
+      heading: 'Certificados <span>SENAI</span>',
+      description: 'Estudante de Desenvolvimento de Sistemas. Histórico de competências transversais e qualificações técnicas adquiridas no SENAI.',
+      courses: [
+        ['code', 'Tecnologia da Informação e Comunicação', 'Competência Transversal'],
+        ['chip', 'Lógica de Programação', 'Competência Transversal'],
+        ['chart', 'Excel Básico', 'Ferramentas Office'],
+        ['lock', 'Por dentro da Segurança Cibernética', 'Segurança da Informação'],
+        ['robot', 'Ética na Inteligência Artificial', 'Tecnologias Emergentes'],
+        ['gear', 'Fundamentos da Inteligência Artificial', 'Fluência Digital'],
+        ['factory', 'Desenvolvimento a Indústria 4.0', 'Inovação Industrial'],
+        ['globe', 'Cidadania Digital e Uso Consciente da Internet', 'Ética Digital'],
+        ['leaf', 'Desvendando ESG', 'Sustentabilidade e Governança'],
+        ['leaf', 'Desvendando a Descarbonização', 'Meio Ambiente'],
+        ['cycle', 'Geração de Valor Circular e Modelos de Negócios', 'Negócios'],
+        ['scroll', 'Fundamentos da Gestão de Projetos Aplicados', 'Gestão e Indústria'],
+        ['palette', 'Design Thinking', 'Metodologias Ágeis'],
+        ['bulb', 'Empreender SENAI', 'Empreendedorismo'],
+        ['hourglass', 'Gestão do Tempo', 'Soft Skills'],
+        ['helmet', 'Segurança no Trabalho', 'Competência Transversal'],
+        ['check', 'Compliance: Prevenir, Identificar e Corrigir', 'Modo de Agir']
+      ],
+      featured: {
+        title: 'Carta de Honra ao Mérito',
+        category: 'Premiação do Concurso Melhor Desempenho Escolar · 1º semestre de 2026',
+        description: 'Reconhecimento pelos resultados de rendimento escolar e frequência: média geral 92,0 e frequência 100%.',
+        file: './certificados/SENAI/Carta-Honra-ao-Merito-1-Semestre-2026.pdf',
+        downloadName: 'Carta de Honra ao Mérito - SENAI.pdf'
+      }
+    },
+    sebrae: {
+      institution: 'SEBRAE',
+      logo: './images/cursos/sebrae.jpg',
+      heading: 'Cursos <span>SEBRAE</span>',
+      description: 'Trilha Vitrine Sebrae — desenvolvimento pessoal, atitude empreendedora e criatividade.',
+      certificates: [
+        ['Vai Lá e Faz', 'Vitrine Sebrae', './images/thumbs/sebrae-vai-la-e-faz.jpg', './certificados/Vitrine%20Sebrae/Vai%20L%C3%A1%20e%20Faz.pdf', 'Vai Lá e Faz.pdf'],
+        ['Cheio de Atitude', 'Vitrine Sebrae', './images/thumbs/sebrae-cheio-de-atitude.jpg', './certificados/Vitrine%20Sebrae/Cheio%20de%20Atitude.pdf', 'Cheio de Atitude.pdf'],
+        ['Fala aí', 'Vitrine Sebrae', './images/thumbs/sebrae-fala-ai.jpg', './certificados/Vitrine%20Sebrae/Fala%20a%C3%AD.pdf', 'Fala aí.pdf'],
+        ['Meu Sucesso', 'Vitrine Sebrae', './images/thumbs/sebrae-meu-sucesso.jpg', './certificados/Vitrine%20Sebrae/Meu%20Sucesso.pdf', 'Meu Sucesso.pdf'],
+        ['Criativos: O que são? Onde vivem? Do que se alimentam?', 'Vitrine Sebrae', './images/thumbs/sebrae-criativos.jpg', './certificados/Vitrine%20Sebrae/Criativos%20O%20que%20s%C3%A3o%20Onde%20vivem%20Do%20que%20se%20alimentam.pdf', 'Criativos.pdf'],
+        ['Fui lá e fiz', 'Vitrine Sebrae', './images/thumbs/sebrae-fui-la-e-fiz.jpg', './certificados/Vitrine%20Sebrae/Fui%20l%C3%A1%20e%20fiz.pdf', 'Fui lá e fiz.pdf'],
+        ['Essa Metamorfose Ambulante', 'Vitrine Sebrae', './images/thumbs/sebrae-metamorfose.jpg', './certificados/Vitrine%20Sebrae/Essa%20Metamorfose%20Ambulante.pdf', 'Essa Metamorfose Ambulante.pdf']
+      ]
+    },
+    sesi: {
+      institution: 'SESI',
+      logo: './images/cursos/sesi.jpg',
+      heading: 'Certificados <span>SESI</span>',
+      description: 'Participações e conquistas alcançadas na instituição SESI.',
+      certificates: [
+        ['Participação Selibi 2025', 'Evento / Competição', './images/thumbs/sesi-selibi-2025.jpg', './certificados/Sesi/Selibi2025.jpg', 'Selibi2025.jpg'],
+        ['Canguru de Matemática 2025', 'Olimpíada / Participação', './images/thumbs/sesi-canguru-2025.jpg', './certificados/Sesi/Canguru%202025.png', 'Canguru 2025.png']
+      ]
+    },
+    fundacaoBradesco: {
+      institution: 'Fundação Bradesco',
+      logo: './images/cursos/fundacaoBradesco.jpg',
+      heading: 'Fundação <span>Bradesco</span>',
+      description: 'Cursos de qualificação e aperfeiçoamento profissional.',
+      certificates: [
+        ['Educação Financeira', 'Fundação Bradesco', './images/thumbs/bradesco-educacao-financeira.jpg', './certificados/Funda%C3%A7%C3%A3o%20Bradesco/Certificado_Educa%C3%A7%C3%A3o_Financeira.pdf', 'Certificado_Educação_Financeira.pdf']
+      ]
+    },
+    outrosCursos: {
+      institution: 'Extras',
+      logo: null,
+      heading: 'Certificados <span>Extras</span>',
+      description: 'Confira meus cursos complementares e certificados, que ampliam meus conhecimentos e habilidades em tecnologia.',
+      certificates: [
+        ['Conecta — Comunicação & Multimídia', 'Curso realizado na Igreja', './images/thumbs/extras-conecta.jpg', './certificados/Extras/ConectaMidia.jpg', 'Conecta-Comunicacao-Multimidia.jpg'],
+        ['Gemini Academy para Universitários 2026', 'Funcionalidades do Google Gemini', './images/thumbs/extras-gemini.jpg', './certificados/Extras/GeminiAcademy.jpg', 'Gemini Academy para Universitários 2026.jpg']
+      ]
+    }
+  };
+
+  // Gera os cartões de certificados a partir dos dados acima.
+  function createCertificateCard(cert) {
+    return `
+      <article class="cert px" data-reveal data-tilt>
+        <div class="cert-thumb">
+          <img src="${cert.image}" alt="Miniatura do certificado ${cert.title}" width="560" height="396" loading="lazy" decoding="async" />
+        </div>
+        <div class="cert-info">
+          <h3>${cert.title}</h3>
+          <p>${cert.category}</p>
+          <div class="cert-actions">
+            <a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Ver original ↗</a>
+            <a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar ↓</a>
+          </div>
+        </div>
+        <span class="glare" aria-hidden="true"></span>
+      </article>`;
+  }
+
+  function createCourseCard(course) {
+    const [icon, title, category] = course;
+    return `
+      <article class="mini-card px" data-reveal>
+        <span class="pxi" data-px="${icon}"></span>
+        <div><h3>${title}</h3><p>${category}</p></div>
+      </article>`;
+  }
+
+  function createFeaturedCertificate(cert) {
+    return `
+      <article class="cert cert-featured px" data-reveal data-tilt>
+        <div class="cert-featured-mark">
+          <span class="pxi" data-px="scroll" aria-hidden="true"></span>
+          <span class="cert-featured-label">HONRA AO MÉRITO · 2026</span>
+        </div>
+        <div class="cert-info">
+          <h3>${cert.title}</h3>
+          <p>${cert.category}</p>
+          <p class="cert-featured-description">${cert.description}</p>
+          <div class="cert-actions">
+            <a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Visualizar carta ↗</a>
+            <a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar carta ↓</a>
+          </div>
+        </div>
+        <span class="glare" aria-hidden="true"></span>
+      </article>`;
+  }
+
+  function buildCertificatePage(name) {
+    const data = certificateData[name];
+    if (!data) return '';
+
+    const header = `
+      <section class="page-header">
+        <div class="container">
+          <p class="crumbs" data-reveal><a href="./index.html">home</a> / <a href="./index.html#certificados">certificados</a> / <span>${name}</span></p>
+          ${data.logo ? `<img class="inst-logo" src="${data.logo}" alt="Logo ${data.institution}" />` : ''}
+          <h1 data-reveal style="--d: 1">${data.heading}</h1>
+          <p data-reveal style="--d: 2">${data.description}</p>
+        </div>
+      </section>`;
+
+    let cards = '';
+    if (name === 'senai') {
+      cards += '<div class="certificate-featured"><h2>Reconhecimento escolar</h2>';
+      cards += createFeaturedCertificate(data.featured);
+      cards += '</div>';
+      cards += data.courses.map(createCourseCard).join('');
+    } else {
+      cards = data.certificates.map(([title, category, image, file, downloadName]) =>
+        createCertificateCard({ title, category, image, file, downloadName })
+      ).join('');
+    }
+
+    return `
+      <main id="main">
+        ${header}
+        <section class="page-section">
+          <div class="container"><div class="certificate-grid">${cards}</div></div>
+        </section>
+        <div class="container page-nav">
+          <a href="./index.html" class="btn"><span class="pxi" data-px="arrowup" style="transform:rotate(-90deg)"></span>Página inicial</a>
+          <a href="./index.html#certificados" class="btn btn-ghost"><span class="pxi" data-px="scroll"></span>Todos os certificados</a>
+        </div>
+      </main>`;
+  }
+
   function showCertificateCategory(name) {
     if (!certOverview || !certDetail || !certContent || !certPages[name]) return;
     certContent.innerHTML = certPages[name].replace(/<main[^>]*>/, '').replace(/<\/main>\s*$/, '');
