@@ -865,3 +865,14 @@ html:not(.js) .boot { display: none; }
     border-bottom: 2px solid var(--line);
   }
 }
+
+.cert-file-pending {
+  display: inline-block;
+  max-width: 52ch;
+  padding: 9px 11px;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  font-family: var(--f-mono);
+  font-size: .72rem;
+  line-height: 1.6;
+}
