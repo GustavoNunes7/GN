@@ -65,10 +65,10 @@ window.GN_DATA = {
     { id: 'i-iot', cat: 'IoT', icon: 'chip', name: 'Integração IoT', status: 'doing', href: '#projetos',
       desc: 'Recursos de integração com IoT no TechCampus, em desenvolvimento.' },
 
-    { id: 'x-sesi', cat: 'Experiência', icon: 'book', name: 'Jornada SESI', status: 'doing', href: '#trajetoria',
-      desc: 'Estudante do SESI Guarulhos desde 2015.' },
-    { id: 'x-senai', cat: 'Experiência', icon: 'code', name: 'Desenvolvimento de Sistemas', status: 'doing', href: '#trajetoria',
-      desc: 'Estudante de Desenvolvimento de Sistemas no SENAI (2025 – 2026).' },
+    { id: 'x-sesi', cat: 'Experiência', icon: 'book', name: 'Jornada SESI', status: 'done', href: '#trajetoria',
+      desc: 'Ensino Médio concluído no SESI Guarulhos (2015 – 2026).' },
+    { id: 'x-senai', cat: 'Experiência', icon: 'code', name: 'Técnico em Desenvolvimento de Sistemas', status: 'done', href: '#trajetoria',
+      desc: 'Curso Técnico em Desenvolvimento de Sistemas concluído no SENAI (2025 – 2026).' },
     { id: 'x-aprendiz', cat: 'Experiência', icon: 'brief', name: 'Jovem Aprendiz', status: 'doing', href: '#trajetoria',
       desc: 'Jovem Aprendiz do Consórcio Cantareira (2025 – 2026).' },
 
