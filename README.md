@@ -1,6 +1,6 @@
 # 🎮 Portfólio GN · Gustavo Nunes
 
-Portfólio de **Gustavo Nunes — Desenvolvedor de Sistemas em formação**, com identidade **pixel art + HUD de jogo + 3D**, mantendo as cores originais do GN.
+Portfólio de **Gustavo Nunes — Técnico em Desenvolvimento de Sistemas**, com identidade **pixel art + HUD de jogo + 3D**, mantendo as cores originais do GN.
 
 🔗 **Deploy:** https://gustavonunes7.github.io/GN/
 
@@ -8,6 +8,11 @@ Portfólio de **Gustavo Nunes — Desenvolvedor de Sistemas em formação**, com
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+## 🎓 Formação concluída
+
+- **SESI Guarulhos:** Ensino Médio concluído.
+- **SENAI:** Técnico em Desenvolvimento de Sistemas concluído.
 
 ## ✨ O que tem
 
