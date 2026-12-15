@@ -831,11 +831,18 @@ html:not(.js) .boot { display: none; }
   border-right: 2px solid var(--line);
   text-align: center;
 }
-.cert-featured-mark .pxi {
-  width: 54px;
-  height: 54px;
-  filter: drop-shadow(4px 4px 0 rgba(0,0,0,.45));
+.cert-featured-cover {
+  display: block;
+  width: min(100%, 190px);
+  max-height: 230px;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  padding: 7px;
+  background: #f4f1e8;
+  border: 2px solid var(--green);
+  box-shadow: 5px 5px 0 rgba(0,0,0,.35);
 }
+
 .cert-featured-label {
   font-family: var(--f-pixel);
   font-size: .55rem;
