@@ -378,7 +378,7 @@
         category: 'Premiação do Concurso Melhor Desempenho Escolar · 1º semestre de 2026',
         description: 'Reconhecimento pelos resultados de rendimento escolar e frequência: média geral 92,0 e frequência 100%.',
         file: null, // Defina o caminho do PDF quando o arquivo for enviado ao repositório.
-        expectedFile: './certificados/SENAI/Carta-Honra-ao-Merito-1-Semestre-2026.pdf',
+        expectedFile: './certificados/SENAI/CartadeHonraaoMérito-GUSTAVO-NUNES-DA-SILVA.pdf',
         downloadName: 'Carta de Honra ao Mérito - SENAI.pdf'
       }
     },
