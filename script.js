@@ -515,8 +515,8 @@
   }
 
   function showCertificateCategory(name) {
-    if (!certOverview || !certDetail || !certContent || !certPages[name]) return;
-    certContent.innerHTML = certPages[name].replace(/<main[^>]*>/, '').replace(/<\/main>\s*$/, '');
+    if (!certOverview || !certDetail || !certContent || !certificateData[name]) return;
+    certContent.innerHTML = buildCertificatePage(name).replace(/<main[^>]*>/, '').replace(/<\/main>\s*$/, '');
     certOverview.hidden = true;
     certDetail.hidden = false;
     hydrate();
