@@ -377,7 +377,8 @@
         title: 'Carta de Honra ao Mérito',
         category: 'Premiação do Concurso Melhor Desempenho Escolar · 1º semestre de 2026',
         description: 'Reconhecimento pelos resultados de rendimento escolar e frequência: média geral 92,0 e frequência 100%.',
-        file: './certificados/SENAI/Carta-Honra-ao-Merito-1-Semestre-2026.pdf',
+        file: null, // Defina o caminho do PDF quando o arquivo for enviado ao repositório.
+        expectedFile: './certificados/SENAI/Carta-Honra-ao-Merito-1-Semestre-2026.pdf',
         downloadName: 'Carta de Honra ao Mérito - SENAI.pdf'
       }
     },
@@ -467,8 +468,7 @@
           <p>${cert.category}</p>
           <p class="cert-featured-description">${cert.description}</p>
           <div class="cert-actions">
-            <a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Visualizar carta ↗</a>
-            <a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar carta ↓</a>
+            ${cert.file ? `<a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Visualizar carta ↗</a><a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar carta ↓</a>` : `<span class="cert-file-pending">Arquivo original aguardando inclusão no repositório.</span>`}
           </div>
         </div>
         <span class="glare" aria-hidden="true"></span>
