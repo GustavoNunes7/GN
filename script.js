@@ -377,9 +377,8 @@
         title: 'Carta de Honra ao Mérito',
         category: 'Premiação do Concurso Melhor Desempenho Escolar · 1º semestre de 2026',
         description: 'Reconhecimento pelos resultados de rendimento escolar e frequência: média geral 92,0 e frequência 100%.',
-        file: null, // Defina o caminho do PDF quando o arquivo for enviado ao repositório.
-        expectedFile: './certificados/Senai/Carta_de_Honra_ao_Merito.jpg',
-        downloadName: 'Carta de Honra ao Mérito - SENAI.pdf'
+        file: './certificados/Senai/Carta_de_Honra_ao_Merito.jpg',
+        downloadName: 'Carta_de_Honra_ao_Merito.jpg'
       }
     },
     sebrae: {
@@ -460,7 +459,7 @@
     return `
       <article class="cert cert-featured px" data-reveal data-tilt>
         <div class="cert-featured-mark">
-          <span class="pxi" data-px="scroll" aria-hidden="true"></span>
+          <img class="cert-featured-cover" src="${cert.file || cert.expectedFile}" alt="Carta de Honra ao Mérito do SENAI" loading="lazy">
           <span class="cert-featured-label">HONRA AO MÉRITO · 2026</span>
         </div>
         <div class="cert-info">
@@ -468,7 +467,7 @@
           <p>${cert.category}</p>
           <p class="cert-featured-description">${cert.description}</p>
           <div class="cert-actions">
-            ${cert.file ? `<a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Visualizar carta ↗</a><a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar carta ↓</a>` : `<span class="cert-file-pending">Arquivo original aguardando inclusão no repositório.</span>`}
+            ${cert.file ? `<a href="${cert.file}" class="link-px" target="_blank" rel="noopener noreferrer">Visualizar carta ↗</a><a href="${cert.file}" class="link-px" download="${cert.downloadName}">Baixar carta ↓</a>` : `<span class="cert-file-pending">Imagem da carta indisponível.</span>`}
           </div>
         </div>
         <span class="glare" aria-hidden="true"></span>
